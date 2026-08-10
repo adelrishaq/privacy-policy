@@ -1,0 +1,373 @@
+<!doctype html>
+<!--
+  This document is complete. Nothing in it is a placeholder waiting to be filled.
+
+  There is deliberately no postal address. Shopify does not require one, and the CCPA
+  thresholds that would require a business address are not met. The operator is an
+  individual, so a postal address would mean publishing a home address permanently. If a
+  business address ever exists, adding it back is an improvement; inventing one is not.
+
+  The technical statements in this document were written against the app's source code
+  and are accurate as of the effective date. If the app's data handling changes, this
+  document changes with it: it lives at docs/privacy-policy.html in the app's own
+  repository so the two are reviewed together.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Vexno</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --text: #1c1c1c;
+        --muted: #5c5f62;
+        --rule: #e1e3e5;
+        --background: #ffffff;
+        --accent: #f6f6f7;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --text: #e3e5e7;
+          --muted: #a8acb1;
+          --rule: #35383b;
+          --background: #16181a;
+          --accent: #1f2224;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0 auto;
+        padding: 48px 20px 96px;
+        max-width: 46rem;
+        background: var(--background);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+      }
+
+      h1 {
+        font-size: 1.9rem;
+        line-height: 1.25;
+        margin: 0 0 8px;
+      }
+
+      h2 {
+        font-size: 1.2rem;
+        margin: 44px 0 12px;
+        padding-top: 20px;
+        border-top: 1px solid var(--rule);
+      }
+
+      p,
+      li {
+        margin: 0 0 14px;
+      }
+
+      ul {
+        padding-left: 22px;
+      }
+
+      /* Inherits the body colour so the contact address stays readable in both themes. */
+      a {
+        color: inherit;
+        text-decoration-color: var(--muted);
+        text-underline-offset: 2px;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.88em;
+        background: var(--accent);
+        padding: 1px 5px;
+        border-radius: 4px;
+      }
+
+      .dates {
+        color: var(--muted);
+        font-size: 0.92rem;
+        margin-bottom: 32px;
+      }
+
+      .summary {
+        background: var(--accent);
+        border: 1px solid var(--rule);
+        border-radius: 8px;
+        padding: 20px 24px 8px;
+        margin: 28px 0 8px;
+      }
+
+      .summary p:last-child {
+        margin-bottom: 14px;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin: 0 0 16px;
+        font-size: 0.95rem;
+      }
+
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 9px 12px 9px 0;
+        border-bottom: 1px solid var(--rule);
+      }
+
+      th {
+        font-weight: 600;
+      }
+
+      footer {
+        margin-top: 56px;
+        padding-top: 20px;
+        border-top: 1px solid var(--rule);
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy Policy</h1>
+    <p class="dates">
+      For <strong>Vexno</strong>, a Shopify app operated by Adel Rishaq.<br />
+      Effective 10 August 2026.
+    </p>
+
+    <div class="summary">
+      <p><strong>The short version.</strong></p>
+      <p>
+        This app requests no access to your shop's data. Its access scopes are empty, so
+        it cannot read your orders, products, or customers, and it never does.
+      </p>
+      <p>
+        It stores one record per shop: the shop's domain and the credentials that let the
+        app open its own admin page, encrypted. Nothing about your customers reaches us,
+        including the consent answers the banner collects.
+      </p>
+      <p>
+        When you uninstall the app, that record is deleted.
+      </p>
+    </div>
+
+    <h2>Who we are</h2>
+    <p>
+      Vexno is operated by Adel Rishaq, established in Israel. Questions about this
+      policy, or about any of the data described in it, are answered at
+      <a href="mailto:adelrishaq.dev@outlook.com">adelrishaq.dev@outlook.com</a>.
+    </p>
+
+    <h2>What the app does</h2>
+    <p>
+      The app adds a cookie consent banner to your storefront. A visitor's answer is
+      recorded through Shopify's Customer Privacy API, which is Shopify's own mechanism
+      for storing consent. The app can also hold back recognised third-party analytics
+      and advertising scripts until a visitor allows the purpose they serve, and it
+      publishes the visitor's choices onto the page so your own scripts can read them.
+    </p>
+    <p>
+      All of that runs in the visitor's browser. None of it sends anything to us.
+    </p>
+
+    <h2>What we do not collect</h2>
+    <p>
+      Shopify classifies apps by the customer data they use. This app requests no access
+      scopes at all, which places it at the level Shopify describes as
+      <em>no customer data</em>.
+    </p>
+    <ul>
+      <li>
+        <strong>Nothing through Shopify's APIs.</strong> With empty access scopes the app
+        cannot read orders, products, customers, inventory, or any other shop data.
+      </li>
+      <li>
+        <strong>Nothing about your storefront's visitors.</strong> Consent answers are
+        held by Shopify and by the visitor's own browser. They are never transmitted to
+        us, and we have no way to read them.
+      </li>
+      <li>
+        <strong>No tracking of your visitors.</strong> The app sets no cookies on your
+        storefront, runs no analytics of its own, and makes no network requests to us
+        from your storefront.
+      </li>
+      <li>
+        <strong>No contents of privacy requests.</strong> When Shopify sends a customer
+        data request or redaction request, the app records that the request arrived and
+        deliberately does not record what it contained, because those messages carry
+        customer email addresses, phone numbers, and order identifiers.
+      </li>
+    </ul>
+
+    <h2>What we store</h2>
+    <p>One record per installed shop, and application logs.</p>
+
+    <table>
+      <tr>
+        <th>Shop domain</th>
+        <td>Identifies the installation, for example <code>example.myshopify.com</code>.</td>
+      </tr>
+      <tr>
+        <th>Access and refresh tokens</th>
+        <td>
+          Issued by Shopify at installation so the app can authenticate its own admin
+          page. Encrypted before they are written to the database.
+        </td>
+      </tr>
+      <tr>
+        <th>Session state and expiry</th>
+        <td>Technical values Shopify's authentication uses.</td>
+      </tr>
+      <tr>
+        <th>Application logs</th>
+        <td>
+          When Shopify delivers a webhook, the app writes a line recording the event type,
+          the shop domain, and Shopify's delivery identifier. The hosting provider keeps
+          these logs for 7 days.
+        </td>
+      </tr>
+    </table>
+
+    <p>
+      The session table also carries columns for a user's name, email address, and user
+      identifier. They come from Shopify's standard app template and are never filled,
+      because the app uses offline sessions only and therefore never receives those
+      details. We state this plainly rather than claim the columns do not exist.
+    </p>
+
+    <h2>What happens in your browser</h2>
+    <p>
+      The app's setup screen can check your storefront for you. When you press the button,
+      it opens your storefront in a tab; the banner script reports back whether the banner
+      is running, whether script blocking is on, whether a reopen link is present, and
+      whether Shopify's own banner is also active. That report is a handful of yes-or-no
+      answers about the page. It carries nothing about any visitor, which is enforced by
+      an automated test rather than by convention alone.
+    </p>
+    <p>
+      The result is kept in your browser's session storage so the screen can show it
+      again. It is not sent to us and it is discarded when you close the tab.
+    </p>
+    <p>
+      During installation and sign-in, Shopify's authentication sets cookies in the
+      Shopify admin. Those are part of Shopify's platform rather than something this app
+      collects.
+    </p>
+
+    <h2>How we use what we store</h2>
+    <p>
+      Only to run the app: to recognise your shop, to authenticate its admin page, and to
+      keep it working. We do not use it for analytics, profiling, advertising, or
+      training any model, and we do not sell it or share it for anyone else's purposes.
+    </p>
+
+    <h2>How long we keep it</h2>
+    <p>
+      The shop record is kept for as long as the app is installed. When you uninstall,
+      Shopify notifies the app and the record is deleted immediately. Shopify sends a
+      second notification about forty-eight hours later, and the app deletes again on that
+      one as well, so a missed first delivery cannot leave the record behind.
+    </p>
+    <p>
+      Logs are kept for 7 days, after which the hosting provider discards them. They are
+      not archived anywhere else, so after 7 days they are gone rather than merely out of
+      reach.
+    </p>
+
+    <h2>Responding to privacy requests</h2>
+    <p>
+      Shopify requires every app on the App Store to answer three requests, whether or not
+      the app holds personal data. This app answers all three:
+    </p>
+    <ul>
+      <li>
+        <strong>A request for a customer's data.</strong> The app holds no customer data,
+        so there is nothing to return.
+      </li>
+      <li>
+        <strong>A request to delete a customer's data.</strong> The app holds no customer
+        data, so there is nothing to delete.
+      </li>
+      <li>
+        <strong>A request to delete a shop's data.</strong> The app deletes the shop's
+        record.
+      </li>
+    </ul>
+    <p>
+      Each request is verified against Shopify's signature before it is acted on, and a
+      request that fails verification is refused.
+    </p>
+    <p>
+      If you want to exercise a right over the data described here — to see it, correct
+      it, or have it deleted — write to
+      <a href="mailto:adelrishaq.dev@outlook.com">adelrishaq.dev@outlook.com</a>.
+    </p>
+
+    <h2>Security</h2>
+    <ul>
+      <li>
+        Access and refresh tokens are encrypted with AES-256-GCM before they are stored.
+        The encryption key is held in the hosting environment, never in the database and
+        never in the source code.
+      </li>
+      <li>Traffic to and from the app travels over HTTPS.</li>
+      <li>
+        Every webhook Shopify sends is verified against its signature before the app acts
+        on it.
+      </li>
+      <li>
+        The app requests no access scopes, so a compromise of the app could not be used to
+        read your shop's data.
+      </li>
+    </ul>
+
+    <h2>Where data is processed, and who else is involved</h2>
+    <p>
+      The app and its database run in Ohio, in the United States. The operator is
+      established in Israel.
+    </p>
+    <p>
+      One other party is involved: the hosting provider that runs the application server
+      and its database, and therefore stores the shop record described above on our
+      behalf. We do not share what we store with anyone else.
+    </p>
+
+    <h2>What this policy covers, and what it does not</h2>
+    <p>
+      This policy describes how the app handles data. It does not describe your own store,
+      which has its own privacy policy and its own responsibilities.
+    </p>
+    <p>
+      What the banner says, which regions see it, and which scripts run on your storefront
+      are your settings and your content. Automatic script blocking reaches scripts that a
+      page adds to itself while running; scripts written directly into a theme start
+      loading before anything on the page can intervene, and the app documents this limit
+      where the feature is configured. Nothing in this document is legal advice.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If the app's data handling changes, this document is updated before the change
+      reaches merchants, and the effective date at the top changes with it.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Vexno is operated by Adel Rishaq in Israel. Write to
+      <a href="mailto:adelrishaq.dev@outlook.com">adelrishaq.dev@outlook.com</a> with any
+      question about this policy, or to exercise any right over the data it describes.
+    </p>
+
+    <footer>
+      <p>This policy is governed by the laws of Israel.</p>
+    </footer>
+  </body>
+</html>
